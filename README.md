@@ -39,7 +39,7 @@ FROM nandyalu/python-ffmpeg:latest
 # Example of installing additional Python packages
 # WORKDIR /app
 # COPY pyproject.toml .
-# RUN uv pip install --no-cache --native-tls --system -r pyproject.toml
+# RUN uv pip install --no-cache --system-certs --system -r pyproject.toml
 
 
 # Create a non-root user/group and switch to it
