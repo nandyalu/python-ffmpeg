@@ -18,7 +18,7 @@ COPY ./pyproject.toml /app/pyproject.toml
 COPY ./uv.lock /app/uv.lock
 
 # Install Python dependencies using uv pip install
-RUN uv pip install --no-cache --native-tls --system -r pyproject.toml
+RUN uv pip install --no-cache --system-certs --system -r pyproject.toml
 
 # Install ffmpeg using install_ffmpeg.sh script
 COPY ./scripts/install_ffmpeg.sh /tmp/install_ffmpeg.sh
